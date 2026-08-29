@@ -2,9 +2,9 @@ import SwiftUI
 
 /// Entry point for the Life Navigation System iOS application.
 ///
-/// The first version is local and dependency-free. It presents a single
-/// mobile-first dashboard built from the placeholder content in
-/// `DashboardService`.
+/// Presents the mobile-first dashboard. The Physical Health card is wired to
+/// the read-only `HealthKitProvider` by `DashboardView`'s default parameter;
+/// the remaining five sections come from `DashboardService`.
 @main
 struct LifeNavigationSystemApp: App {
     var body: some Scene {

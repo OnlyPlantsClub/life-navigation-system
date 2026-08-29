@@ -15,6 +15,19 @@ enum DashboardSectionKind: String, CaseIterable, Identifiable {
 
     var id: String { rawValue }
 
+    /// The five placeholder (non-Health) sections, in display order. The
+    /// Physical Health card is rendered separately from live HealthKit data and
+    /// is therefore not part of the static placeholder list.
+    static var staticCardKinds: [DashboardSectionKind] {
+        [
+            .financialPosition,
+            .currentPriorities,
+            .lifeBalance,
+            .primaryBottleneck,
+            .recommendedNextAction,
+        ]
+    }
+
     /// Human-readable title shown in the dashboard.
     var title: String {
         switch self {

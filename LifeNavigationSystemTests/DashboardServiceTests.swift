@@ -3,17 +3,17 @@ import XCTest
 
 final class DashboardServiceTests: XCTestCase {
 
-    func testProvidesExactlySixSections() {
-        XCTAssertEqual(DashboardService.sections.count, 6)
+    func testProvidesExactlyFiveSections() {
+        XCTAssertEqual(DashboardService.sections.count, 5)
     }
 
-    func testSectionsCoverAllExpectedKinds() {
+    func testSectionsCoverAllStaticPlaceholderKinds() {
         let kinds = Set(DashboardService.sections.map(\.kind))
-        XCTAssertEqual(kinds, Set(DashboardSectionKind.allCases))
+        XCTAssertEqual(kinds, Set(DashboardSectionKind.staticCardKinds))
     }
 
     func testSectionOrderMatchesDeclaredDisplayOrder() {
-        XCTAssertEqual(DashboardService.sections.map(\.kind), DashboardSectionKind.allCases)
+        XCTAssertEqual(DashboardService.sections.map(\.kind), DashboardSectionKind.staticCardKinds)
     }
 
     func testSectionIDsAreUnique() {

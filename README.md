@@ -12,11 +12,13 @@ financial security, or joy.
 
 ## Status
 
-Early product discovery. Notion is the current planning prototype; this
-repository is the durable technical and product-specification home.
+Native iPhone is the approved product direction; this repository is the durable
+technical home of the SwiftUI iOS app. Notion is demoted to a discovery
+scratchpad.
 
-The immediate goal is to validate the model through real use before selecting
-an application stack or building sensitive integrations.
+The current milestone lands a read-only Apple Health snapshot behind the
+`HealthProviding` protocol, populating the Physical Health card automatically.
+See [decision record 0001](decisions/0001-native-iphone-and-healthkit-first.md).
 
 ## Core loop
 
@@ -36,14 +38,15 @@ Orient -> diagnose -> choose -> experiment -> measure -> learn -> repeat
 
 ## Near-term validation
 
-1. Use Notion to capture objectives, projects, experiments, friction points,
-   and reviews.
-2. Test explicit capacity limits: one primary objective, up to three active
+1. Validate the native iPhone architecture with a read-only Apple Health
+   snapshot on the Physical Health card (this milestone).
+2. Verify real Health retrieval on a physical device (deferred until a signing
+   team and device are available).
+3. Test explicit capacity limits: one primary objective, up to three active
    projects, three weekly outcomes, and one main daily outcome.
-3. Run small experiments against real bottlenecks, starting with work-arrival
+4. Run small experiments against real bottlenecks, starting with work-arrival
    reliability and financial baselining.
-4. Record which recommendations help and which create unnecessary burden.
-5. Design software only after useful recurring workflows become clear.
+5. Record which recommendations help and which create unnecessary burden.
 
 ## Repository conventions
 

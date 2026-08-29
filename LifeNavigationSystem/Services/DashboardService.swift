@@ -7,8 +7,10 @@ import Foundation
 /// friction points, constraint hypotheses, interventions, and experiments)
 /// without changing the views.
 enum DashboardService {
-    /// The six dashboard sections, in display order.
-    static let sections: [DashboardSection] = DashboardSectionKind.allCases.map { kind in
+    /// The five static placeholder sections, in display order. The Physical
+    /// Health card is provided separately from live HealthKit data, so it is
+    /// no longer part of the placeholder list.
+    static let sections: [DashboardSection] = DashboardSectionKind.staticCardKinds.map { kind in
         DashboardSection(kind: kind, summary: placeholderSummary(for: kind))
     }
 
@@ -20,7 +22,10 @@ enum DashboardService {
     private static func placeholderSummary(for kind: DashboardSectionKind) -> String {
         switch kind {
         case .physicalHealth:
-            return "Placeholder — sleep, movement, nutrition, and recovery signals will appear here."
+            // The physical-health placeholder summary has been removed: the
+            // card is now backed by read-only HealthKit data and is never
+            // passed here (`sections` maps only over `staticCardKinds`).
+            fatalError("Physical health is no longer a placeholder.")
         case .financialPosition:
             return "Placeholder — cash-flow baseline, runway, and recurring costs will appear here."
         case .currentPriorities:

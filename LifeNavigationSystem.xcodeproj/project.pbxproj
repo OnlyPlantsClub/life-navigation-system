@@ -14,6 +14,15 @@
 		A30000000000000000000005 /* DashboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* DashboardService.swift */; };
 		A30000000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* Assets.xcassets */; };
 		A30000000000000000000007 /* DashboardServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* DashboardServiceTests.swift */; };
+		A30000000000000000000008 /* HealthSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* HealthSnapshot.swift */; };
+		A30000000000000000000009 /* HealthProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* HealthProviding.swift */; };
+		A3000000000000000000000A /* HealthAuthorizationFlagStoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* HealthAuthorizationFlagStoring.swift */; };
+		A3000000000000000000000B /* HealthKitProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* HealthKitProvider.swift */; };
+		A3000000000000000000000C /* FixtureHealthProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* FixtureHealthProvider.swift */; };
+		A3000000000000000000000D /* HealthSnapshotViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* HealthSnapshotViewModel.swift */; };
+		A3000000000000000000000E /* PhysicalHealthCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* PhysicalHealthCardView.swift */; };
+		A3000000000000000000000F /* HealthSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* HealthSnapshotTests.swift */; };
+		A30000000000000000000010 /* HealthSnapshotViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* HealthSnapshotViewModelTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,6 +45,16 @@
 		A20000000000000000000005 /* DashboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardService.swift; sourceTree = "<group>"; };
 		A20000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20000000000000000000007 /* DashboardServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardServiceTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* HealthSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSnapshot.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* HealthProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthProviding.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* HealthAuthorizationFlagStoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthAuthorizationFlagStoring.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* HealthKitProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitProvider.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* FixtureHealthProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureHealthProvider.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* HealthSnapshotViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSnapshotViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* PhysicalHealthCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicalHealthCardView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* LifeNavigationSystem.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeNavigationSystem.entitlements; sourceTree = "<group>"; };
+		A20000000000000000000010 /* HealthSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSnapshotTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* HealthSnapshotViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSnapshotViewModelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,6 +101,7 @@
 				A1000000000000000000001C /* Views */,
 				A1000000000000000000001D /* Services */,
 				A20000000000000000000006 /* Assets.xcassets */,
+				A2000000000000000000000F /* LifeNavigationSystem.entitlements */,
 			);
 			path = LifeNavigationSystem;
 			sourceTree = "<group>";
@@ -90,6 +110,8 @@
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000007 /* DashboardServiceTests.swift */,
+				A20000000000000000000010 /* HealthSnapshotTests.swift */,
+				A20000000000000000000011 /* HealthSnapshotViewModelTests.swift */,
 			);
 			path = LifeNavigationSystemTests;
 			sourceTree = "<group>";
@@ -106,6 +128,7 @@
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000002 /* DashboardSection.swift */,
+				A20000000000000000000008 /* HealthSnapshot.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -115,6 +138,7 @@
 			children = (
 				A20000000000000000000003 /* DashboardView.swift */,
 				A20000000000000000000004 /* SectionCardView.swift */,
+				A2000000000000000000000E /* PhysicalHealthCardView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -123,8 +147,21 @@
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000005 /* DashboardService.swift */,
+				A1000000000000000000001E /* Health */,
 			);
 			path = Services;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000001E /* Health */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* HealthProviding.swift */,
+				A2000000000000000000000A /* HealthAuthorizationFlagStoring.swift */,
+				A2000000000000000000000B /* HealthKitProvider.swift */,
+				A2000000000000000000000C /* FixtureHealthProvider.swift */,
+				A2000000000000000000000D /* HealthSnapshotViewModel.swift */,
+			);
+			path = Health;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -223,6 +260,13 @@
 				A30000000000000000000003 /* DashboardView.swift in Sources */,
 				A30000000000000000000004 /* SectionCardView.swift in Sources */,
 				A30000000000000000000005 /* DashboardService.swift in Sources */,
+				A30000000000000000000008 /* HealthSnapshot.swift in Sources */,
+				A30000000000000000000009 /* HealthProviding.swift in Sources */,
+				A3000000000000000000000A /* HealthAuthorizationFlagStoring.swift in Sources */,
+				A3000000000000000000000B /* HealthKitProvider.swift in Sources */,
+				A3000000000000000000000C /* FixtureHealthProvider.swift in Sources */,
+				A3000000000000000000000D /* HealthSnapshotViewModel.swift in Sources */,
+				A3000000000000000000000E /* PhysicalHealthCardView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -231,6 +275,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				A30000000000000000000007 /* DashboardServiceTests.swift in Sources */,
+				A3000000000000000000000F /* HealthSnapshotTests.swift in Sources */,
+				A30000000000000000000010 /* HealthSnapshotViewModelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -369,10 +415,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LifeNavigationSystem/LifeNavigationSystem.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Read steps, active energy, exercise, resting heart rate, and sleep to show a private on-device snapshot. Nothing leaves your device.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -397,10 +445,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LifeNavigationSystem/LifeNavigationSystem.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Read steps, active energy, exercise, resting heart rate, and sleep to show a private on-device snapshot. Nothing leaves your device.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
